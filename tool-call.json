@@ -1,0 +1,8 @@
+{
+  "id": "call-1",
+  "type": "function",
+  "function": {
+    "name": "create_ticket",
+    "arguments": "{\"title\":\"Build failed\"}"
+  }
+}

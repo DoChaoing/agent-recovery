@@ -1,0 +1,118 @@
+{
+  "prepared": {
+    "keyed": {
+      "exit": 71,
+      "before": "prepared",
+      "tickets_before": 0,
+      "after": "done",
+      "tickets_after": 1,
+      "attempts": 1,
+      "ticket": 1
+    },
+    "manual": {
+      "exit": 71,
+      "before": "prepared",
+      "tickets_before": 0,
+      "after": "done",
+      "tickets_after": 1,
+      "attempts": 1,
+      "ticket": 1
+    },
+    "blind": {
+      "exit": 71,
+      "before": "prepared",
+      "tickets_before": 0,
+      "after": "done",
+      "tickets_after": 1,
+      "attempts": 1,
+      "ticket": 1
+    }
+  },
+  "dispatching": {
+    "keyed": {
+      "exit": 72,
+      "before": "dispatching",
+      "tickets_before": 0,
+      "after": "done",
+      "tickets_after": 1,
+      "attempts": 2,
+      "ticket": 1
+    },
+    "manual": {
+      "exit": 72,
+      "before": "dispatching",
+      "tickets_before": 0,
+      "after": "review",
+      "tickets_after": 0,
+      "attempts": 1,
+      "ticket": null
+    },
+    "blind": {
+      "exit": 72,
+      "before": "dispatching",
+      "tickets_before": 0,
+      "after": "done",
+      "tickets_after": 1,
+      "attempts": 2,
+      "ticket": 1
+    }
+  },
+  "committed": {
+    "keyed": {
+      "exit": 73,
+      "before": "dispatching",
+      "tickets_before": 1,
+      "after": "done",
+      "tickets_after": 1,
+      "attempts": 2,
+      "ticket": 1
+    },
+    "manual": {
+      "exit": 73,
+      "before": "dispatching",
+      "tickets_before": 1,
+      "after": "review",
+      "tickets_after": 1,
+      "attempts": 1,
+      "ticket": null
+    },
+    "blind": {
+      "exit": 73,
+      "before": "dispatching",
+      "tickets_before": 1,
+      "after": "done",
+      "tickets_after": 2,
+      "attempts": 2,
+      "ticket": 2
+    }
+  },
+  "recorded": {
+    "keyed": {
+      "exit": 74,
+      "before": "done",
+      "tickets_before": 1,
+      "after": "done",
+      "tickets_after": 1,
+      "attempts": 1,
+      "ticket": 1
+    },
+    "manual": {
+      "exit": 74,
+      "before": "done",
+      "tickets_before": 1,
+      "after": "done",
+      "tickets_after": 1,
+      "attempts": 1,
+      "ticket": 1
+    },
+    "blind": {
+      "exit": 74,
+      "before": "done",
+      "tickets_before": 1,
+      "after": "done",
+      "tickets_after": 1,
+      "attempts": 1,
+      "ticket": 1
+    }
+  }
+}
